@@ -5,6 +5,7 @@
   "description": "Smart productivity extension with Task Manager, Tab Control, and AI Insights",
   "permissions": [
     "tabs",
+    "tabGroups",
     "storage",
     "alarms",
     "activeTab"
